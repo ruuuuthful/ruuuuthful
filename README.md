@@ -49,5 +49,5 @@ I'm interested in research and technical opportunities related to:
 
 ## Connect
 
-- LinkedIn: [add your LinkedIn here]
-- Email: [optional]
+- LinkedIn: www.linkedin.com/in/ruuuu0921
+- Email: annieruyan@gmail.com
